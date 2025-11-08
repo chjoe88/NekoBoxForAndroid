@@ -1,0 +1,16 @@
+# NekoBoxForAndroid
+
+
+
+一、介绍
+
+NekoBox for Android 是一款基于 [sing-box](https://www.google.com/search?q=sing-box&sca_esv=cc001bef2c82a561&sxsrf=AE3TifMHm8wFUnxZYGIv1-xRp3IeNuhZqw%3A1762575202053&ei=YsMOacaHA-SRur8Pk_SXuQo&ved=2ahUKEwjqqL_y2OGQAxXple4BHZL-NK4QgK4QegQIARAB&uact=5&oq=NekoBoxForAndroid介绍&gs_lp=Egxnd3Mtd2l6LXNlcnAiF05la29Cb3hGb3JBbmRyb2lk5LuL57uNMggQABiABBiiBDIIEAAYgAQYogQyCBAAGIAEGKIESPULULIFWPIKcAF4AZABAZgBmQKgAeMNqgEDMi03uAEDyAEA-AEBmAIGoALRCcICChAAGLADGNYEGEfCAgcQABiABBgNwgIGEAAYDRgewgIIEAAYChgNGB6YAwCIBgGQBgqSBwUxLjAuNaAHkhmyBwMyLTW4B8sJwgcFMi4zLjHIBws&sclient=gws-wiz-serp&mstk=AUtExfAxh36GeX0moCsIpuvAvssJKaMSoSeYkqOxDloo4I6doweFlZnVgqTkQeKT_Cyjtw7yOPSLKPvWKPeH4Tjom0lStGNm2DWtdlfd5Bpxhz01vt_GVXJB1GAQidA7MxzNV3f33kQBwqfZkVMy4x5JL9rzc1BEb7QKzy_5BCMjEtheXk4vFWBfX798JDjky8epQN03GmnN-sU_IV8Wsu5U619MgdQepcGy4a-54i-pYPJOSnKt3spRfKII9lRhxaYuBwQVP-9Emv8bAHSdqo4SAf1e&csui=3) 的通用代理工具，用于在 Android 设备上建立代理连接。它支持多种代理协议，包括 SOCKS、HTTP(S)、SSH、Shadowsocks、VMess、Trojan 和 VLESS 等，并且可以与 AnyTLS 一起使用。该应用旨在为 Android 用户提供一个统一的工具来管理和使用这些代理协议。 
+
+官网：https://nekobox.tools/
+
+github作者项目地址：https://github.com/MatsuriDayo/NekoBoxForAndroid
+
+点击即可下载https://github.com/MatsuriDayo/NekoBoxForAndroid/releases/download/1.4.1/NekoBox-1.4.1-arm64-v8a.apk
+
+
+
